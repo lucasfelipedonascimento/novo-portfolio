@@ -7,9 +7,9 @@ type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
 };
 
 const buttonVariants = {
-  primary: "bg-accent text-ink-900",
-  secondary: "bg-white/10 text-foreground",
-  icon: "h-[1.25rem] w-[1.25rem] flex items-center justify-center text-foreground",
+  primary: "px-4 py-2 bg-accent text-ink-900",
+  secondary: "px-4 py-2 bg-white/10 text-foreground",
+  icon: "h-10 w-10 flex items-center justify-center text-foreground",
 };
 
 const Button = forwardRef<HTMLButtonElement, ButtonProps>(
@@ -17,7 +17,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     return (
       <button
         ref={ref}
-        className={`px-4 py-2 rounded font-medium ${buttonVariants[variant]} ${className}`}
+        className={`rounded font-medium ${buttonVariants[variant]} ${className}`}
         {...rest}
       >
         {children}

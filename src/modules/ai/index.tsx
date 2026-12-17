@@ -41,9 +41,9 @@ export function AiWorkflow({ id }: { id: string }) {
           Programo ao lado de agentes de IA, todos os dias
         </h2>
         <p className="text-foreground/70 max-w-2xl">
-          Doulandia, AutomatizaAÍ RPA LAB e Órbita foram construídos com
-          Claude Code como parceiro de desenvolvimento, do planejamento à
-          revisão de código — não só para gerar trechos soltos.
+          Usei o Claude Code para planejar, desenvolver e revisar Doulandia,
+          AutomatizaAÍ RPA LAB e Órbita — do planejamento à revisão de código,
+          não só para gerar trechos soltos.
         </p>
       </div>
 

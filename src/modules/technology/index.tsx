@@ -26,6 +26,7 @@ import {
   SiClaude,
   SiGooglegemini,
   SiThreedotjs,
+  SiGoogle,
 } from "react-icons/si";
 import SharePoint from "../../../public/Microsoft_Office_SharePoint_(2019–2025).png";
 import PowerAutomate from "../../../public/Microsoft_Power_Automate.png";
@@ -40,7 +41,7 @@ const groups = [
     featured: true,
     items: [
       { icon: SiClaude, label: "Claude Code" },
-      { icon: SiGooglegemini, label: "Gemini API" },
+      { icon: SiGooglegemini, label: "Gemini PRO" },
     ],
   },
   {
@@ -98,6 +99,8 @@ const groups = [
     label: "Ferramentas",
     items: [
       { icon: VscVscode, label: "VS Code" },
+      { icon: SiClaude, label: "Claude Code Desktop" },
+      { icon: SiGoogle, label: "Antigravity" },
       { icon: FaFigma, label: "Figma" },
       { icon: SiCanva, label: "Canva" },
     ],
