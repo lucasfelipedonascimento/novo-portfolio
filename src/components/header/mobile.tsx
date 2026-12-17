@@ -12,23 +12,26 @@ export function Mobile() {
   return (
     <div className="flex xl:hidden">
       <Button variant="icon" onClick={() => setOpen(true)}>
-        <IoIosMenu size={30} />
+        <IoIosMenu size={28} />
       </Button>
 
       <div
-        className={`${
-          open ? "block" : "hidden"
-        } absolute top-0 left-0 w-full bg-black shadow-lg h-screen`}
+        className={
+          (open ? "block" : "hidden") +
+          " fixed inset-0 bg-ink-900/95 backdrop-blur-md z-50"
+        }
       >
-        <Nav onClick={() => setOpen(false)} />
-
         <Button
-          variant="secondary"
-          className="absolute top-4 right-4"
+          variant="icon"
+          className="absolute top-6 right-6"
           onClick={() => setOpen(false)}
         >
-          <IoClose size={30} />
+          <IoClose size={28} />
         </Button>
+
+        <div className="flex h-full items-center justify-center">
+          <Nav onClick={() => setOpen(false)} />
+        </div>
       </div>
     </div>
   );
