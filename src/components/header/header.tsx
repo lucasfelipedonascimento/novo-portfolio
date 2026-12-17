@@ -11,7 +11,7 @@ export function Header() {
 
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 xl:px-10 h-20">
         <Link href="/" className="flex items-center gap-2">
-          <Image src={Logo} width={40} height={52} alt="Logo" className="h-12 w-auto" />
+          <Image src={Logo} width={45} height={52} alt="Logo" className="h-12 w-auto" />
           <span className="hidden sm:block font-mono text-sm text-foreground/70">
             lucas<span className="text-accent">.dev</span>
           </span>
