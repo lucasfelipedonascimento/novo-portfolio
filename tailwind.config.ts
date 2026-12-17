@@ -12,6 +12,19 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        accent: {
+          DEFAULT: "#34d399",
+          soft: "#a7f3d0",
+        },
+        ink: {
+          900: "#09090b",
+          800: "#121214",
+          700: "#1c1c1f",
+        },
+      },
+      fontFamily: {
+        sans: ["var(--font-geist-sans)"],
+        mono: ["var(--font-geist-mono)"],
       },
     },
   },
